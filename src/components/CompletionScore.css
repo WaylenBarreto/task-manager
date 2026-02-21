@@ -1,0 +1,70 @@
+/* Completion Score */
+.completion-score {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 2px solid var(--gray-200);
+  transition: all var(--transition);
+}
+
+.completion-score:hover {
+  border-color: var(--violet-300);
+  box-shadow: var(--shadow-sm);
+}
+
+.completion-score-circle {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.completion-progress {
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.completion-bg {
+  fill: none;
+  stroke: var(--gray-200);
+  stroke-width: 3;
+}
+
+.completion-fill {
+  fill: none;
+  stroke: var(--violet-500);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.5s ease;
+}
+
+.completion-pct {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--violet-700);
+}
+
+.completion-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.completion-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+
+.completion-text {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+}
